@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Panel </title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/top.css">
+    <link rel="stylesheet" href="css/middle.css">
+    <link rel="stylesheet" href="css/bottom.css">
+    <script src="js/top.js"></script>
+    <script src="js/middle.js"></script>
+    <script src="js/bottom.js"></script>
+    <script src="js/darkmode.js"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+</head>
+<body>
+  <div class="main-container">
+    <div class="inner-container">
+        <!-- Top Section -->
+        <div class="top">
+           <div class="top-container">
+              <div class="status-bar">
+            <div class="status-bar-icons">
+              <div class="sim-name">
+                Jio True5G - Jio
+              </div>
+              <span class="icon-spaces">
+                <i class="material-symbols-outlined" id="icons">signal_cellular_3_bar</i>
+              </span>
+              <div class="sim-name">
+                Vi India
+              </div>
+              <span class="icon-spaces">
+                <i class="material-symbols-outlined" id="icons">signal_cellular_3_bar</i>
+              </span>
+              <div class="volte">
+                <span class="vo">Vo</span><br>
+                <span class="lte">LTE</span>
+              </div>
+
+            <div class="net-speed">
+              <span class="speed-num">31.89</span><br>
+              <span class="speed-num">kb/s</span>
+            </div>
+
+              <!-- <span class="icon-spaces">
+                <i class="material-symbols-outlined" id="icons">notifications_off</i>
+              </span> -->
+              <!-- <span class="icon-spaces">
+                <i class="material-symbols-outlined" id="icons">wifi</i>
+              </span> -->
+              <span class="icon-spaces">
+                <i class="material-symbols-outlined" id="icons">battery_4_bar</i>
+              </span>
+              <div class="battery">68%</div>
+            </div>
+          </div>
+            
+
+          <!-- time container -->
+          <div class="time-container">
+              <div class="daily-time">
+                  9:17
+              </div>
+              <div class="edit-icon">
+                  <i class="material-icons" id="icons">edit</i>
+              </div>
+          </div>
+
+          <!-- date container -->
+           <div class="date-container">
+              <div class="daily-date">
+                  Tue,Aug 19
+              </div>
+           </div>
+           <!-- data usage details -->
+         <div class="data-usage">
+            <marquee behavior="scroll" direction="left" scrollamount="3s">
+              <div class="data-info">
+                Jio True5G - Jio has used 5.87 GB today and 62.85 GB this month
+                </div>
+            </marquee>
+            <i class="material-icons" id="arrow">arrow_forward_ios</i>
+          </div>
+        </div>
+
+           </div> 
+
+        
+
+        <!-- Middle Section -->
+        <div class="middle">
+           
+            <div class="middile-top">
+              <div>
+                <button class="wifi-call" onclick="switchOn(this)">
+                  <i class="material-icons" class="icon">wifi_calling</i>
+                  <span class="wifi-call-name">VoWiFi</span>
+              </button>
+              </div>
+              <div class="space-middle">
+               
+              </div>
+              <div>
+                <button class="wifi" onclick="switchOn(this)">
+                  <i class="material-icons">wifi</i>
+                  <span class="wifi-call-name">Wi-Fi</span>
+              </button>
+              </div>
+            </div>
+
+            <!-- middle bottom row 1 -->
+            <div class="middle-bottom">
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button" onclick="switchOn(this)">
+                      <i class="material-icons" id="icon-size">signal_cellular_null</i>
+                  </button>
+                  <div class="name-container">
+                      <a href="mobiledata.html" class="name">Mobile data</a>
+                      <i class="material-icons" id="arrow-size">arrow_forward_ios</i>
+                  </div>
+                </div>
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button" onclick="switchOn(this)">
+                      <i class="material-icons" id="icon-size">bluetooth</i>
+                  </button>
+                  <a href="bluetooth.html" class="name">Bluetooth</a>
+                  <i class="material-icons" id="arrow-size">arrow_forward_ios</i>
+                </div>
+
+                <div class="quick-panel-item" >
+                  <button class="quick-panel-button" onclick="switchOn(this)">
+                      <i class="material-symbols-outlined" id="icon-size">mobile_rotate</i>
+                  </button>
+                  <a href="" class="name">Auto-rotate</a>
+                </div>
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button"  onclick="switchOn(this)">
+                      <i class="material-icons" id="icon-size">flashlight_on</i>
+                  </button>
+                  <a href="" class="name">Flashlight</a>
+                </div>
+            </div>
+
+            <!-- middle bottom row 2 -->
+            <div class="middle-bottom">
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button" onclick="switchOn(this)">
+                      <i class="material-symbols-outlined" id="icon-size">mobile_vibrate</i>
+                  </button>
+                  <div class="name-container">
+                      <a href="sounds&vibrations.html" class="name">Vibration Mode</a>
+                  </div>
+                </div>
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button" onclick="switchOn(this)">
+                      <i class="material-icons" id="icon-size">notifications_off</i>
+                  </button>
+                  <a href="" class="name">Silent Mode</a>
+                </div>
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button"  onclick="switchOn(this)">
+                      <i class="material-symbols-outlined" id="icon-size">flight</i>
+                  </button>
+                  <a href="" class="name">Flight Mode</a>
+                </div>
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button"  onclick="switchOn(this)">
+                      <i class="material-icons" id="icon-size">wifi_tethering</i>
+                  </button>
+                  <a href="" class="name">Hotspot</a>
+                </div>
+            </div>
+            
+            <!-- middle bottom row 3 -->
+            <div class="middle-bottom">
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button"  onclick="switchOn(this)">
+                      <i class="material-icons" id="icon-size">screenshot</i>
+                  </button>
+                  <div class="name-container">
+                      <a href="" class="name">S-capture</a>
+                  </div>
+                </div>
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button"  onclick="switchOn(this)">
+                      <i class="material-icons" id="icon-size">home</i>
+                  </button>
+                  <a href="" class="name">Device controls</a>
+                </div>
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button"  onclick="switchOn(this)">
+                      <i class="material-symbols-outlined" id="icon-size">brightness_2</i>
+                  </button>
+                  <a href="" class="name">Eye Protection</a>
+                </div>
+
+                <div class="quick-panel-item">
+                  <button class="quick-panel-button"  onclick="switchOn(this)">
+                      <i class="material-icons" id="icon-size">brightness_4</i>
+                  </button>
+                  <a href="" class="name">Dark theme</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Section -->
+        <div class="bottom">
+               <div id="brightness_bar">
+              <i class="material-icons" id="low">brightness_low</i>
+              <!-- <i class="material-symbols-outlined"></i> -->
+              <input type="range"  id="brightnessSlider" min="0" max="100" >
+              <i class="material-icons" id="auto">brightness_auto</i>
+
+            </div>
+            <div class="icons" id="icons_row">
+              <i class="material-icons">account_circle</i>
+              <a href="settingsPage.html" id="anchor-tag"><i class="material-icons">settings</i></a>
+              <i class="material-icons">search</i>
+              <i class="material-icons">power_settings_new</i>
+            </div>
+        </div>
+    </div>
+  </div>
+</body>
+</html>
